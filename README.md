@@ -1,6 +1,6 @@
-<img align="right" alt="Coding owl" width="450" src="./assets/capybara.png"/>
 
 ## 😎 Hi, I'm Dũng!
+<img align="right" alt="Coding owl" width="350" src="./assets/capybara.png"/>
 
 **Digital Craftsman (Developer / Programmer)**  
 Full Stack Developer with strong skills in **ReactJS, NodeJS, TypeScript**, and a passion for building clean, user-friendly digital products.
