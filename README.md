@@ -1,3 +1,5 @@
+<img align="right" alt="Coding owl" width="450" src="./assets/capybara.png"/>
+
 ## 😎 Hi, I'm Dũng!
 
 **Digital Craftsman (Developer / Programmer)**  
@@ -11,6 +13,7 @@ Full Stack Developer with strong skills in **ReactJS, NodeJS, TypeScript**, and 
 - ❤️ Enjoy contributing to open-source & small community projects.
 
 ![](https://komarev.com/ghpvc/?username=DoDung-BePresent&color=green)
+
 
 ### 🙌 Thanks for visiting!  
 If you like my work, feel free to ⭐ my repos.  
