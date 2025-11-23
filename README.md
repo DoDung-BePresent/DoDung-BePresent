@@ -1,16 +1,16 @@
-## Hi there 👋
+## 😎 Hi, I'm Dũng!
 
-<!--
-**DoDung-BePresent/DoDung-BePresent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Digital Craftsman (Developer / Programmer)**  
+Full Stack Developer with strong skills in **ReactJS, NodeJS, TypeScript**, and a passion for building clean, user-friendly digital products.
 
-Here are some ideas to get you started:
+- ✨ Student of life — always learning.  
+- 🌱 Currently exploring: **System design, Cloud (Azure), DevOps basics**.  
+- 💻 Full-stack focus: ReactJS (FE) + NodeJS/Express + PostgreSQL/MongoDB (BE).  
+- 🧱 Intern experience at **FPT Software** (Frontend ReactJS).  
+- 📚 Love writing clean code & building real-world projects.  
+- ❤️ Enjoy contributing to open-source & small community projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![](https://komarev.com/ghpvc/?username=DoDung-BePresent&color=green)
+
+### 🙌 Thanks for visiting!  
+If you like my work, feel free to ⭐ my repos.  
